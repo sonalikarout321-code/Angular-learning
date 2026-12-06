@@ -16,6 +16,6 @@ export class AppComponent {
 
 
   showMessage(){
-    this.message = "Welcome to my application";
+    this.message = "Welcome to my new application";
   }
 }
