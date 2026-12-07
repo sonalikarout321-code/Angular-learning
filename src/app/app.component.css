@@ -2,3 +2,7 @@
     justify-content: center;
     display: grid;
 }
+.name{
+    display: flex;
+    justify-content: center;
+}

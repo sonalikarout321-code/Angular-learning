@@ -1,25 +1,7 @@
-<h1>User management</h1>
+<h1>User management app</h1>
 
-<!-- <h3>String interpolation</h3>
-<div>Name : {{name}}</div>
-<div>Age: {{age}}</div>
+<div class="my-name">My name is {{name}} .</div>
 
-<br>
-<h3>Property binding</h3>
-<br>
-
-<img [src]="image" alt="">
-<br>
-<button [disabled]="isDisabled">Submit</button>
-
-
-<h3>Event Binding</h3>
-
-<button (click)="showMessage()">
-  Click Me
-</button>
-
-<p>{{message}}</p> -->
 
 
 <h3>Routing</h3>
@@ -30,5 +12,91 @@
   <li routerLink="/contactus">ContactUs</li>
   <li routerLink="/interpolation">Interpolation Practice</li>
 </ul>
+Enter number:
+<!-- <input type="text" [(ngModel)]="number">
+<button (click)="changeImage()">Change Image</button>
+<br>
+<br> -->
 
+<h3>String interpolation</h3>
+<div>Name : {{name}}</div>
+<div>Age: {{age}}</div>
+
+<br>
+<h3>Property binding</h3>
+<br>
+
+Normal html
+<img src="imageUrl" alt="">
+
+<br>
+<br>
+After adding angular property binding
+<br>
+<img [src]="imageUrl" alt="">
+<br>
+<br>
+
+Normal html button
+<br>
+<br>
+<button disabled>I am normal Button</button>
+
+<br>
+<br>
+
+After adding property binding 
+ <br>
+<button [disabled]="isDisabled">I am not normal</button>
+
+
+<h3>Event Binding</h3>
+
+<button (click)="showMessage()">
+  Click Me
+</button>
+
+<p>{{message}}</p>
+
+
+
+
+event haldning dropdown example
+
+<select (change)="selectName($event)">
+  <option value="rama">Rama</option>
+  <option value="sita">Sita</option>
+  <option value="hari">Hari</option>
+</select>
+
+<div>
+  Selected name is =>  {{selectedName}}
+</div>
+
+Task 4:
+--------------
+normal radio Button
+
+
+
+
+Radio button with event handling 
+
+
+
+
+
+<h3>Two way data binding </h3>
+
+<input type="text" [(ngModel)]="name" >
+
+Message => {{name}}
+
+<br>
+
+
+Task 5:
+
+Addition of two number using two input box and show the total value on click of button Addition.
+<br><br><br>
 <router-outlet />
