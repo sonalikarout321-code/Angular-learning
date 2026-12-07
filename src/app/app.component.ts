@@ -17,7 +17,7 @@ export class AppComponent {
   number: number = 0;
   selectedName: string = "";
   showMessage(){
-    this.message = "Welcome to my application";
+    this.message = "Welcome to my new application";
   }
 
   changeImage(){
