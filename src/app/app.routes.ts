@@ -4,8 +4,8 @@ import { AboutusComponent } from './components/router/aboutus/aboutus.component'
 import { ContactusComponent } from './components/router/contactus/contactus.component';
 import { InterpolationComponent } from './components/databinding/interpolation/interpolation.component';
 import { EventhandlingComponent } from './components/databinding/eventhandling/eventhandling.component';
-
-
+import{TaskComponent} from './task/task.component';
+import{AlldaytaskComponent} from './alldaytask/alldaytask.component';
 export const routes : Routes = [
     {
         path: '',
@@ -26,5 +26,11 @@ export const routes : Routes = [
     },
      {
        path: 'eventhandling',component: EventhandlingComponent 
+    },
+    {
+        path:'task',component:TaskComponent
+    },
+    {
+        path:'alldaytask', component:AlldaytaskComponent
     }
 ];
