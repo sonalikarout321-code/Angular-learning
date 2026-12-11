@@ -6,6 +6,7 @@ import { InterpolationComponent } from './components/databinding/interpolation/i
 import { EventhandlingComponent } from './components/databinding/eventhandling/eventhandling.component';
 import{TaskComponent} from './task/task.component';
 import{AlldaytaskComponent} from './alldaytask/alldaytask.component';
+import { DirectivesComponent } from './components/directives/directives.component';
 export const routes : Routes = [
     {
         path: '',
@@ -32,5 +33,8 @@ export const routes : Routes = [
     },
     {
         path:'alldaytask', component:AlldaytaskComponent
+    },
+     {
+        path:'directives', component:DirectivesComponent
     }
 ];

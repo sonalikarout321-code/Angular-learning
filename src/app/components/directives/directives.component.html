@@ -1,0 +1,70 @@
+--- Structural directives ---
+<h3>Old Angular version</h3>
+
+<br>
+<br>
+
+<div>
+    <p *ngIf="isVisible">directives works!</p>
+    <button (click)="changeVisibility()">Change Visiblity</button>
+</div>
+<br>
+Eample 2
+<br>
+<div *ngFor="let player of players">
+    <span>{{player}}</span>
+</div>
+ <br>
+Example 2
+<br>
+<select name="" id="">
+    <option value="" *ngFor="let player of players">{{player}}</option>
+</select>
+<br>
+<br>
+<input type="text" placeholder="Enter week day number" [(ngModel)]="weekNumber">
+
+<div [ngSwitch]="weekNumber">
+    <p *ngSwitchCase="'1'">I am monday</p>
+
+    <p *ngSwitchCase="'2'">I am tuesday</p>
+
+    <p *ngSwitchCase="'3'">I am Wednesday</p>
+
+    <p *ngSwitchDefault>Invalid week number ...!</p>
+</div>
+
+
+<h3>New Angular version</h3>
+
+
+@if(isVisible){
+    <div>Welcome to new angular version</div>
+}
+
+
+
+@for(player of players; track player){
+    <li>{{player}}</li>
+}
+
+
+<br>
+<br>
+<input type="text" placeholder="Enter week day number" [(ngModel)]="weekNumber">
+
+@switch (dayNumber) {
+  @case (1) { <p>Monday</p> }
+  @case (2) { <p>Tuesday</p> }
+  @case (3) { <p>Wednesday</p> }
+  @case (4) { <p>Thursday</p> }
+  @case (5) { <p>Friday</p> }
+  @case (6) { <p>Saturday</p> }
+  @case (7) { <p>Sunday</p> }
+  @default { <p class="error">Invalid day number! Please enter a number between 1 and 7.</p> }
+}
+
+attribute directives
+
+
+component directive
