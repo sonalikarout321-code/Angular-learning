@@ -11,5 +11,5 @@ export class TaskComponent {
   rollno:number=25
   age:number=19
   collegename:string="SVM Autonomous College"
-  
+
 }
