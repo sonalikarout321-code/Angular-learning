@@ -13,11 +13,31 @@ export class DirectivesComponent {
   players: any = ["Anil", "Suraj", "Aman", "Suresh"];
   weekNumber: number = 0;
   dayNumber: number = 0;
+  isActive: boolean = false;
+  color: string = 'red';
   changeVisibility() {
     if (this.isVisible) {
       this.isVisible = false;
-    } else if (!this.isVisible) {
+    } else {
       this.isVisible = true;
+    }
+  }
+
+  changeColor() {
+    if (this.isActive) {
+      this.isActive = false;
+    } else {
+      this.isActive = true;
+    }
+  }
+
+  changeStyle() {
+    if (this.color == 'red') {
+      this.color = 'blue';
+    } else if (this.color == 'blue') {
+      this.color = 'red';
+    } else {
+      this.color = 'yellow';
     }
   }
 }

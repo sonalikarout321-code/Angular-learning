@@ -66,7 +66,36 @@ Example 2
 <br>
 <br>
 <br>
-attribute directives
+Attribute directives
+<br>
+<br>
+<br>
 
 
-component directive
+Directive	Purpose
+<br>
+ngClass :	Dynamically applies CSS classes
+<br>
+ngStyle: 	Dynamically applies inline styles
+<br>
+ngModel: 	Provides two-way data binding
+
+<div>
+<p [ngClass]="isActive ? 'active': 'inactive'">Welcome to ngClass directive example</p>
+</div>
+
+<button (click)="changeColor()">Change Color</button>
+<br><br><br>
+
+
+<div>
+<p [ngStyle]="{'color': color}">Welcome to ngStyle directive example</p>
+</div>
+
+
+
+<button (click)="changeStyle()">Change Style</button>
+<br><br><br>
+
+
+Component directive
