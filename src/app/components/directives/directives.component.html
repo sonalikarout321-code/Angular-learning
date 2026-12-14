@@ -63,8 +63,39 @@ Example 2
   @case (7) { <p>Sunday</p> }
   @default { <p class="error">Invalid day number! Please enter a number between 1 and 7.</p> }
 }
+<br>
+<br>
+<br>
+Attribute directives
+<br>
+<br>
+<br>
 
-attribute directives
+
+Directive	Purpose
+<br>
+ngClass :	Dynamically applies CSS classes
+<br>
+ngStyle: 	Dynamically applies inline styles
+<br>
+ngModel: 	Provides two-way data binding
+
+<div>
+<p [ngClass]="isActive ? 'active': 'inactive'">Welcome to ngClass directive example</p>
+</div>
+
+<button (click)="changeColor()">Change Color</button>
+<br><br><br>
 
 
-component directive
+<div>
+<p [ngStyle]="{'color': color}">Welcome to ngStyle directive example</p>
+</div>
+
+
+
+<button (click)="changeStyle()">Change Style</button>
+<br><br><br>
+
+
+Component directive

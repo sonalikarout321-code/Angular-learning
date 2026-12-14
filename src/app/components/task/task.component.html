@@ -3,15 +3,22 @@
 <p>My Name:{{name}}</p>
 <p>rollno:{{rollno}}</p>
 <p>my age:{{age}}</p>
-<p>My college Name:{{collegename}}</p><br><br>
-
-<div>task no 4
-    <br>select gender
-    <input type="radio" id="male" name="gender" value="male">
+<p>My college Name:{{collegename}}</p>
+<h3>Task No 2</h3><div><h3>Normal radio button </h3>
+    <input type="radio"  name="gender" value="male">
     <label for="male">Male</label>
-    <input type="radio" id="female" name="gender" value="female">
+    <input type="radio" name="gender" value="female">
     <label for="female" >female</label>
-</div>
-<p>Normal radio button with event handling</p>
-select gender
-    
+</div><h3>Normal radio button with event handling:</h3>
+<p>Select Gender</p>
+    <input type="radio" name="gender" (change)="selectGender('male')">
+    <label for="male">Male</label>
+    <input type="radio" name="gender" (change)="selectGender('female')">
+    <label for="female">female</label>
+    <p>Selected Gender:{{gender}}</p>
+    <br>
+    <h3>Task No.3</h3>
+    <input type="number"  [(ngModel)]="a">
+    <input type="number" [(ngModel)]="b"><br><br>
+    <button (click)="add()">Addition</button>
+    <h3>Total:{{total}}</h3>
