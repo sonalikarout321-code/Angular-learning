@@ -8,8 +8,6 @@ import { RouterLink } from '@angular/router';
   styleUrl: './alldaytask.component.css'
 })
 export class AlldaytaskComponent {
-name:string="Rahul"
-marks:number=85
-subject:string="Computer Science"
+
 
 }

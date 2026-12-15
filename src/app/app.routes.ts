@@ -7,6 +7,7 @@ import { EventhandlingComponent } from './components/databinding/eventhandling/e
 import{TaskComponent} from'./components/task/task.component';
 import{AlldaytaskComponent} from './components/alldaytask/alldaytask.component';
 import { DirectivesComponent } from './components/directives/directives.component';
+
 export const routes : Routes = [
     {
         path: '',
@@ -36,5 +37,5 @@ export const routes : Routes = [
     },
      {
         path:'directives', component:DirectivesComponent
-    }
+     }
 ];

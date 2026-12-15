@@ -16,9 +16,19 @@
     <input type="radio" name="gender" (change)="selectGender('female')">
     <label for="female">female</label>
     <p>Selected Gender:{{gender}}</p>
-    <br>
-    <h3>Task No.3</h3>
-    <input type="number"  [(ngModel)]="a">
+    <br><br>
+    <h3>Task No.2</h3>
+    <p>Enter first number:</p>
+    <input type="number"  [(ngModel)]="a"><br>
+    <p>Enter second number:</p>
     <input type="number" [(ngModel)]="b"><br><br>
-    <button (click)="add()">Addition</button>
-    <h3>Total:{{total}}</h3>
+    <button (click)="add(a,b)">Addition</button>
+    <h3>Total:{{total}}
+
+
+    </h3><br><br>
+    <h3>Task No.3</h3>
+    <p>Enter number:</p>
+    <input type="Number" [(ngModel)]="imageNumber">
+    <button (click)="changeImage()">ChangeImage</button><br><br><br>
+    <img [src]="imageUrl" width="100">
