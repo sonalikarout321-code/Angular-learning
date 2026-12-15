@@ -4,7 +4,7 @@ import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 @Component({
   selector: 'app-task',
-  imports: [RouterLink,FormsModule],
+  imports: [RouterLink, FormsModule],
   templateUrl: './task.component.html',
   styleUrl: './task.component.css'
 })
@@ -14,28 +14,27 @@ export class TaskComponent {
   age: number = 19
   collegename: string = "SVM Autonomous College"
   gender = ""
-  total:number=0;
-  a:number=0;
-  b:number=0
-  imageNumber=0  
-  imageUrl="https://www.pexels.com/search/cute%20cat/"
-  temp:string=this.imageUrl
+  total: number = 0;
+  a: number = 0;
+  b: number = 0
+  imageUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkyydodFSTX9F4GGivsj-RqoJDKaVv3X3Zq50CaMSxWA&s"
+  temp: string = this.imageUrl
+  imageNumber=0
   selectGender(gender: string) {
     this.gender = gender;
   }
-add(a:number,b:number){
-  this.total=this.a+this.b;
-}
-changeImage(){
-  if(this.imageNumber==1){
-   this.imageUrl="https://images.pexels.com/photos/39428172/pexels-photo-39428172.jpeg"
-  }else if(this.imageNumber==2){
-this.imageUrl="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOsiZMnRaPPbQEoH1TcX163T2v5QSb1KaeENneFWThXg&s"
-  }else{
-    this.imageUrl=this.temp
-    
-}
+  add(a: number, b: number) {
+    this.total = this.a + this.b;
+  }
+  changeImage() {
+    if(this.imageNumber==1){
+      this.imageUrl="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZbIveCR90LpGyCc8_j-i5jloGCDNLzSuWCOCj085xeQ&s"
+    }else if(this.imageNumber==2){
+      this.imageUrl="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2qnbjuTffxJCxprtkGuKV6QRylBInMLKb8MGOR-aPSAogaUpPoLHHg4od&s=10"
+    }else{
+      this.imageUrl=this.temp
+    }
 
+  }
 
-}
 }

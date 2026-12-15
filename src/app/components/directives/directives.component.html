@@ -23,7 +23,6 @@ Example 2
 <br>
 <br>
 <input type="text" placeholder="Enter week day number" [(ngModel)]="weekNumber">
-
 <div [ngSwitch]="weekNumber">
     <p *ngSwitchCase="'1'">I am monday</p>
 
@@ -70,6 +69,7 @@ Attribute directives
 <br>
 <br>
 <br>
+Attribute directives are used to changes the appearance of the elements
 
 
 Directive	Purpose
@@ -89,7 +89,7 @@ ngModel: 	Provides two-way data binding
 
 
 <div>
-<p [ngStyle]="{'color': color}">Welcome to ngStyle directive example</p>
+<p [ngStyle]="{'color': color}" style="color: 'red'">Welcome to ngStyle directive example</p>
 </div>
 
 
@@ -99,3 +99,5 @@ ngModel: 	Provides two-way data binding
 
 
 Component directive
+
+<app-compoenentdirective></app-compoenentdirective>

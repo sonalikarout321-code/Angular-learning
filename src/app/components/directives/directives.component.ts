@@ -1,10 +1,11 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { CompoenentdirectiveComponent } from './compoenentdirective/compoenentdirective.component';
 
 @Component({
   selector: 'app-directives',
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule,CompoenentdirectiveComponent],
   templateUrl: './directives.component.html',
   styleUrl: './directives.component.css'
 })
