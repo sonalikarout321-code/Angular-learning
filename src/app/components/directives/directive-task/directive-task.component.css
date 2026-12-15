@@ -1,0 +1,15 @@
+.pass{
+    background-color: green;
+    color: white;
+}
+
+.fail{
+    background-color: red;
+}
+.container{
+    display: grid;
+    justify-content: center;
+}
+.active{
+    font-weight: bold;
+}

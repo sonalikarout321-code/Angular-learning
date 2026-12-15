@@ -26,6 +26,7 @@ export class TaskComponent {
   add(a: number, b: number) {
     this.total = this.a + this.b;
   }
+  // without clicking button change image after inserting the number
   changeImage() {
     if(this.imageNumber==1){
       this.imageUrl="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZbIveCR90LpGyCc8_j-i5jloGCDNLzSuWCOCj085xeQ&s"

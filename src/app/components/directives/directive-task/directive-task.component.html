@@ -1,0 +1,63 @@
+<h2>Directives Task</h2>
+
+<div>
+    <form>
+        <div>
+            <label for="">Enter student name </label>
+            <input type="text" [(ngModel)]="sName" [ngModelOptions]="{standalone: true}">
+        </div>
+        <br>
+        <div>
+            <label for="">Enter student mark </label>
+            <input type="text" [(ngModel)]="sMark" [ngModelOptions]="{standalone: true}">
+        </div>
+        <br>
+        <div>
+            <label for="">Subjects </label>
+            <select (change)="getSubject($event)">
+                <option [value]="subject" *ngFor="let subject of subjects">{{subject}}</option>
+            </select>
+        </div>
+        <br>
+        <button (click)="showResult()">Show Result</button>
+    </form>
+</div>
+
+<div class="container" *ngIf="showResultSection">
+    <h2>Student Result</h2>
+    <div> Name: {{sName}}</div>
+
+    <br>
+    <div> Mark: {{sMark}}</div>
+    <br>
+
+    <div> Subject: {{selectedSubject}}</div>
+
+    <br>
+    @if (sMark >= 40){
+    <span class="pass">Pass</span>
+    } @else {
+    <span class="fail">Fail</span>
+    }
+    <br>
+    <br>
+    <span>Grade:</span>
+    <div>
+        <p *ngIf="sMark >= 80">A</p>
+        <p *ngIf="sMark >= 60 && sMark < 80">B</p>
+        <p *ngIf="sMark >= 50 && sMark < 60">C</p>
+        <p *ngIf="sMark >= 40 && sMark < 50">D</p>
+        <p *ngIf="sMark < 40">Fail</p>
+    </div>
+    <br>
+    <br>
+
+    <b>Subjects:</b>
+    <ul *ngFor="let subject of subjects">
+        <li [ngClass]="subject == selectedSubject ? 'active' : ''">{{subject}}</li>
+    </ul>
+
+
+</div>
+<br>
+<br><br><br><br><br><br><br>
