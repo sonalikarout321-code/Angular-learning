@@ -1,0 +1,19 @@
+<h2>parent Component!</h2>
+
+
+
+
+Message receieved from chield component:
+
+{{myMsg}}
+
+<br>
+<br>
+Send Name to Chield compoent 
+<br>
+<input type="text" [(ngModel)]="studentName">
+
+<app-chield [name]="studentName" (messageEvent)="receiveMessage($event)"></app-chield>
+
+
+

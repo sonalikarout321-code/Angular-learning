@@ -8,6 +8,7 @@ import { TaskComponent } from './components/task/task.component';
 import { AlldaytaskComponent } from './components/alldaytask/alldaytask.component';
 import { DirectivesComponent } from './components/directives/directives.component';
 import { DirectiveTaskComponent } from './components/directives/directive-task/directive-task.component';
+import { ParentComponent } from './components/Parent-chield-communication/parent/parent.component';
 
 export const routes: Routes = [
     {
@@ -41,5 +42,8 @@ export const routes: Routes = [
     },
     {
         path: 'directivestask', component: DirectiveTaskComponent
+    },
+    {
+        path: 'parent', component: ParentComponent
     }
 ];
