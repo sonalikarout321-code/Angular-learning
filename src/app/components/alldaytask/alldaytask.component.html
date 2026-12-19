@@ -1,5 +1,17 @@
 <p>alldaytask works!</p>
 <h3>TASK NO.1</h3>
-
-
-<div>
+<h3>Student Profile</h3>
+<img [src] ="imageUrl" alt="">
+<p> Student Name</p>
+<input type="text" [(ngModel)]="studentName">
+<p>Age</p>
+<input type="text" [(ngModel)]="age" >
+<P>Collage Name</P>
+<input type="text" [(ngModel)]="collageName">
+<button [disabled]="checkValue()">Submit</button>
+<h3>StudentName:{{studentName}}</h3>
+<h3>Age:{{age}}</h3>
+<h3>Collage Name:{{collageName}}</h3>
+<p>Marks:</p>
+<input type="number">
+<button (click)="withIncrementalHydration()">Increment</button>
