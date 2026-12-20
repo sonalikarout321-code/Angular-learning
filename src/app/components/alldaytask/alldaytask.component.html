@@ -8,10 +8,15 @@
 <input type="text" [(ngModel)]="age" >
 <P>Collage Name</P>
 <input type="text" [(ngModel)]="collageName">
-<button [disabled]="checkValue()">Submit</button>
-<h3>StudentName:{{studentName}}</h3>
-<h3>Age:{{age}}</h3>
-<h3>Collage Name:{{collageName}}</h3>
-<p>Marks:</p>
-<input type="number">
+<p>Marks</p>
+<input type="text" [(ngModel)]="marks">
+<button [disabled]="checkValue()" (click)="submitData()" (click)="displaydata()">Submit</button>
+<h3>StudentName:{{displayName}}</h3>
+<h3>Age:{{displayAge}}</h3>
+<h3>Collage Name:{{displayCollage}}</h3>
+<p>Marks:{{displaymarks}}</p>
+<h3>Marks Managemanet:</h3>
+<p>{{totalMarks}}</p>
 <button (click)="withIncrementalHydration()">Increment</button>
+<button (click)="decrement()">Decerement</button>
+<button (click)="reset()">Reset</button>
