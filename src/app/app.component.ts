@@ -35,5 +35,6 @@ export class AppComponent {
 
   selectName(event : any ){
     this.selectedName = event.target.value;
+    console.log(this.selectName)
   }
 }
