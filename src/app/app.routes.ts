@@ -9,6 +9,7 @@ import { AlldaytaskComponent } from './components/alldaytask/alldaytask.componen
 import { DirectivesComponent } from './components/directives/directives.component';
 import { DirectiveTaskComponent } from './components/directives/directive-task/directive-task.component';
 import { ParentComponent } from './components/Parent-chield-communication/parent/parent.component';
+import { ServicesExampleComponent } from './components/services-example/services-example.component';
 
 export const routes: Routes = [
     {
@@ -45,5 +46,8 @@ export const routes: Routes = [
     },
     {
         path: 'parent', component: ParentComponent
+    },
+    {
+        path: 'serviceexample', component: ServicesExampleComponent
     }
 ];
