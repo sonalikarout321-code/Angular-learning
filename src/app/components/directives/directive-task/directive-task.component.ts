@@ -23,5 +23,7 @@ export class DirectiveTaskComponent {
 
   showResult() {
     this.showResultSection = true;
+    console.log(this.sName);
+    
   }
 }

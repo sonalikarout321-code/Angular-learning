@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .task-row{
     display:flex;
     justify-content: space-between;
@@ -14,3 +15,18 @@
     background-color: red;
     
 }
+=======
+.grid-container {
+  display: grid;
+  /* Sizes the image column to its content and lets the text fill the rest */
+  grid-template-columns: auto 1fr; 
+  /* Reduces space between the image and text columns */
+  column-gap: 8px; 
+  align-items: center; /* Vertically centers text next to the image */
+}
+
+.item {
+  /* Reduces internal spacing that also pushes content apart */
+  padding: 8px; 
+}
+>>>>>>> b7da03e27e0f8bdd20664a8d691daa0180be4f8b

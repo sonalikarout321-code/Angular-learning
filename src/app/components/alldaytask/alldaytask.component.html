@@ -1,11 +1,20 @@
 <p>alldaytask works!</p>
 <h3>TASK NO.1</h3>
 <h3>Student Profile</h3>
-<img [src] ="imageUrl" alt="">
+<div class="grid-container">
+    <div class="item"><img [src]="imageUrl" alt=""></div>
+    <div class="item">
+        <h3>StudentName:{{studentName}}</h3>
+        <h3>Age:{{age}}</h3>
+        <h3>Collage Name:{{collageName}}</h3>
+        <p>Marks:</p>
+    </div>
+</div>
+
 <p> Student Name</p>
 <input type="text"[(ngModel)]="studentName">
 <p>Age</p>
-<input type="text" [(ngModel)]="age" >
+<input type="text" [(ngModel)]="age">
 <P>Collage Name</P>
 <input type="text" [(ngModel)]="collageName">
 <p>Marks</p>
@@ -18,6 +27,7 @@
 <h3>Marks Managemanet:</h3>
 <p>{{totalMarks}}</p>
 <button (click)="withIncrementalHydration()">Increment</button>
+<<<<<<< HEAD
 <button (click)="decrement()">Decrement</button>
 <button (click)="reset()">Reset</button>
 <br>
@@ -34,3 +44,7 @@
     <span [ngStyle]="{'color':task.status == 'Done'?'green':'red'}">{{task.status}}</span>
     </div>
 
+=======
+<button (click)="decrement()">Decerement</button>
+<button (click)="reset()">Reset</button>
+>>>>>>> b7da03e27e0f8bdd20664a8d691daa0180be4f8b
