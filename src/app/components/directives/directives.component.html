@@ -1,4 +1,4 @@
-fd--- Structural directives ---
+<!-- fd--- Structural directives ---
 <h3>Old Angular version</h3>
 
 <br>
@@ -88,13 +88,15 @@ ngModel: 	Provides two-way data binding
 <br><br><br>
 
 
-<div>
-<p [ngStyle]="{'color': color}" style="color: 'red'">Welcome to ngStyle directive example</p>
-</div>
-
-
-
-<button (click)="changeStyle()">Change Style</button>
+changeStyle() {
+    if (this.color == 'red') {
+      this.color = 'blue';
+    } else if (this.color == 'blue') {
+      this.color = 'red';
+    } else {
+      this.color = 'yellow';
+    }
+  }
 <br><br><br>
 
 
@@ -104,4 +106,4 @@ Component directive
 
 Component Task Component
 
-<app-directive-task></app-directive-task>
+<app-directive-task></app-directive-task> -->

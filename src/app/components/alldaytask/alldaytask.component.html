@@ -3,20 +3,34 @@
 <h3>Student Profile</h3>
 <img [src] ="imageUrl" alt="">
 <p> Student Name</p>
-<input type="text" [(ngModel)]="studentName">
+<input type="text"[(ngModel)]="studentName">
 <p>Age</p>
 <input type="text" [(ngModel)]="age" >
 <P>Collage Name</P>
 <input type="text" [(ngModel)]="collageName">
 <p>Marks</p>
 <input type="text" [(ngModel)]="marks">
-<button [disabled]="checkValue()" (click)="submitData()" (click)="displaydata()">Submit</button>
-<h3>StudentName:{{displayName}}</h3>
-<h3>Age:{{displayAge}}</h3>
-<h3>Collage Name:{{displayCollage}}</h3>
+<button [disabled]="checkValue()"  (click)="displaydata()" (click)="displayResult()">Submit</button>
+<h3>StudentName:{{displaystudentName}}</h3>
+<h3>Age:{{displayage}}</h3>
+<h3>Collage Name:{{displaycollageName}}</h3>
 <p>Marks:{{displaymarks}}</p>
 <h3>Marks Managemanet:</h3>
 <p>{{totalMarks}}</p>
 <button (click)="withIncrementalHydration()">Increment</button>
-<button (click)="decrement()">Decerement</button>
+<button (click)="decrement()">Decrement</button>
 <button (click)="reset()">Reset</button>
+<br>
+<br>
+<br>
+<h1>To-Do-List</h1>
+<button (click)="showButton()">Show Completed</button>
+<button (click)="hideButton()">Hide Completed</button>
+<div *ngFor="let task of filteredTasks">
+<span>{{task.name}}</span>
+</div>
+<div *ngFor="let task of tasks" class="task-row">
+    <span>{{task.name}}</span>
+    <span [ngStyle]="{'color':task.status == 'Done'?'green':'red'}">{{task.status}}</span>
+    </div>
+
